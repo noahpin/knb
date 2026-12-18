@@ -1,0 +1,6 @@
+[submodule "RP2040-Zero-Kicad"]
+	path = RP2040-Zero-Kicad
+	url = https://github.com/CountParadox/RP2040-Zero-Kicad
+[submodule "kicad-keyboard-parts.pretty"]
+	path = kicad-keyboard-parts.pretty
+	url = https://github.com/ebastler/kicad-keyboard-parts.pretty.git
